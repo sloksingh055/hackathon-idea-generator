@@ -1,0 +1,21 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,sans-serif;min-height:100vh;background:linear-gradient(150deg,#312e81,#7c3aed 55%,#db2777);color:#fff;padding:28px 18px}
+.app{max-width:720px;margin:auto;text-align:center}
+h1{font-size:clamp(1.9rem,5vw,3rem)}
+.sub{opacity:.9;margin:10px 0 22px}
+.tracks{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+button{border:none;border-radius:999px;padding:11px 18px;font-size:1rem;cursor:pointer;background:rgba(255,255,255,.18);color:#fff}
+button:hover{background:rgba(255,255,255,.3)}
+.track.active{background:#facc15;color:#1e1b4b;font-weight:700}
+.card{margin:24px 0;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);border-radius:22px;padding:30px;backdrop-filter:blur(10px);min-height:190px}
+.track-label{text-transform:uppercase;letter-spacing:.12em;font-size:.8rem;opacity:.85}
+.card h2{margin:12px 0;font-size:1.7rem}
+.twist{margin-top:14px;font-style:italic;color:#fde68a}
+.actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.primary{background:#22c55e;font-weight:800;padding:13px 26px}
+.primary:hover{background:#16a34a}
+.saved{margin-top:28px;text-align:left;background:rgba(15,23,42,.35);border-radius:16px;padding:18px}
+.saved ul{margin:10px 0 0 18px}
+footer{margin-top:24px;opacity:.85}
+@keyframes pop{from{transform:scale(.96);opacity:.4}to{transform:scale(1);opacity:1}}
+.card.pop{animation:pop .35s ease}
