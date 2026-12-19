@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hackathon Idea Generator — Team Gladiatior</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app">
+<h1>💡 Hackathon Idea Generator</h1>
+<p class="sub">Pick a track, hit generate, build something awesome ⚔️</p>
+<div class="tracks" id="tracks">
+<button class="track active" data-track="all">🎲 Surprise Me</button>
+<button class="track" data-track="voice">🎙️ Voice AI</button>
+<button class="track" data-track="image">🖼️ Image AI</button>
+<button class="track" data-track="video">🎬 Video AI</button>
+</div>
+<section class="card" id="card">
+<p class="track-label" id="track-label">Ready when you are!</p>
+<h2 id="idea-title">Your idea will appear here</h2>
+<p id="idea-desc">Choose a track above and press Generate Idea.</p>
+<p class="twist" id="idea-twist"></p>
+</section>
+<div class="actions">
+<button id="generate" class="primary">Generate Idea ✨</button>
+<button id="copy">📋 Copy</button>
+<button id="save">❤️ Save</button>
+</div>
+<section class="saved">
+<h3>❤️ Saved ideas</h3>
+<ul id="saved-list"></ul>
+</section>
+<footer>Built by Slok Singh · Team Gladiatior ⚔️</footer>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
